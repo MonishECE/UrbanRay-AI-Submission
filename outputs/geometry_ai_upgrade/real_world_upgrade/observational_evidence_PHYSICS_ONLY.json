@@ -1,0 +1,90 @@
+{
+  "status": "ARCHIVED_PHYSICS_ONLY_EXPLORATORY_LANDSAT_COMPARISON",
+  "raw_file_sha256": "ee530b5ff351fc29271617739fcea35b51237759ca042a798d330f90d64cb6e0",
+  "development": {
+    "scenes": 5,
+    "raw_scene_proxy_MAE_C": 2.433,
+    "raw_scene_proxy_RMSE_C": 3.131
+  },
+  "heldout": {
+    "scenes": 5,
+    "raw_scene_proxy_MAE_C": 3.526,
+    "raw_scene_proxy_RMSE_C": 4.061
+  },
+  "scenes": [
+    {
+      "date_utc": "2025-04-23",
+      "split": "development",
+      "observed_landsat_LST_C": 27.847,
+      "physics_modeled_emission_proxy_C": 33.405,
+      "thermal_grid_cells_correlated": 23
+    },
+    {
+      "date_utc": "2025-05-26",
+      "split": "development",
+      "observed_landsat_LST_C": 34.906,
+      "physics_modeled_emission_proxy_C": 32.4,
+      "thermal_grid_cells_correlated": 28
+    },
+    {
+      "date_utc": "2025-06-03",
+      "split": "development",
+      "observed_landsat_LST_C": 37.261,
+      "physics_modeled_emission_proxy_C": 37.888,
+      "thermal_grid_cells_correlated": 27
+    },
+    {
+      "date_utc": "2025-06-11",
+      "split": "development",
+      "observed_landsat_LST_C": 36.313,
+      "physics_modeled_emission_proxy_C": 39.697,
+      "thermal_grid_cells_correlated": 30
+    },
+    {
+      "date_utc": "2025-07-21",
+      "split": "development",
+      "observed_landsat_LST_C": 42.087,
+      "physics_modeled_emission_proxy_C": 42.18,
+      "thermal_grid_cells_correlated": 27
+    },
+    {
+      "date_utc": "2026-05-12",
+      "split": "heldout",
+      "observed_landsat_LST_C": 28.806,
+      "physics_modeled_emission_proxy_C": 30.502,
+      "thermal_grid_cells_correlated": 27
+    },
+    {
+      "date_utc": "2026-06-05",
+      "split": "heldout",
+      "observed_landsat_LST_C": 40.783,
+      "physics_modeled_emission_proxy_C": 46.95,
+      "thermal_grid_cells_correlated": 25
+    },
+    {
+      "date_utc": "2026-06-13",
+      "split": "heldout",
+      "observed_landsat_LST_C": 42.147,
+      "physics_modeled_emission_proxy_C": 47.266,
+      "thermal_grid_cells_correlated": 29
+    },
+    {
+      "date_utc": "2026-07-08",
+      "split": "heldout",
+      "observed_landsat_LST_C": 41.134,
+      "physics_modeled_emission_proxy_C": 41.949,
+      "thermal_grid_cells_correlated": 27
+    },
+    {
+      "date_utc": "2026-07-24",
+      "split": "heldout",
+      "observed_landsat_LST_C": 39.027,
+      "physics_modeled_emission_proxy_C": 42.861,
+      "thermal_grid_cells_correlated": 29
+    }
+  ],
+  "AI_measured_temperature_validation_completed": false,
+  "heldout_scene_count": 5,
+  "observed_data_is_Landsat_ST": true,
+  "limitation": "Older PHYSICS-ONLY proxy vs 100m-native Landsat ST resampled to 30m. No AI thermal validation, no real roof thermometry or measured cooling."
+}

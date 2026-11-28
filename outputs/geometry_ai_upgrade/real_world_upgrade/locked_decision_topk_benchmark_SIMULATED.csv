@@ -1,0 +1,10 @@
+method,top_k_roof_portions,candidate_roof_portions,selection_unit,simulated_reference_avoided_solar_heat_kWh_day,simulator_oracle_kWh_day,simulator_regret_kWh_day,simulator_capture_percent,top_k_overlap_with_simulator_oracle,selected_building_ids
+ai,3,21,spatially held-out ROOF PORTIONS; not complete independent buildings,16034.311980591465,16034.311980591465,0.0,100.0,3,58759|456552|588889
+no_reflection,3,21,spatially held-out ROOF PORTIONS; not complete independent buildings,16034.311980591465,16034.311980591465,0.0,100.0,3,58759|456552|588889
+direct_ai,3,21,spatially held-out ROOF PORTIONS; not complete independent buildings,16034.311980591465,16034.311980591465,0.0,100.0,3,58759|456552|588889
+ai,5,21,spatially held-out ROOF PORTIONS; not complete independent buildings,21517.37445339568,21517.37445339568,0.0,99.99999999999999,5,58759|456552|588889|543700|713109
+no_reflection,5,21,spatially held-out ROOF PORTIONS; not complete independent buildings,21517.37445339568,21517.37445339568,0.0,99.99999999999999,5,58759|456552|588889|543700|713109
+direct_ai,5,21,spatially held-out ROOF PORTIONS; not complete independent buildings,21517.37445339568,21517.37445339568,0.0,99.99999999999999,5,58759|456552|588889|543700|713109
+ai,10,21,spatially held-out ROOF PORTIONS; not complete independent buildings,30315.118382781646,30315.118382781646,0.0,100.0,10,58759|456552|588889|543700|713109|330453|97366|31563|342994|1108007
+no_reflection,10,21,spatially held-out ROOF PORTIONS; not complete independent buildings,30315.118382781646,30315.118382781646,0.0,100.0,10,58759|456552|588889|543700|713109|330453|97366|31563|342994|1108007
+direct_ai,10,21,spatially held-out ROOF PORTIONS; not complete independent buildings,30315.118382781646,30315.118382781646,0.0,100.0,10,58759|456552|588889|543700|713109|330453|97366|31563|342994|1108007

@@ -1,0 +1,316 @@
+{
+  "report_version": "1.0",
+  "inputs_sha256": {
+    "heldout_roof_portion_solar_heat_savings_SIMULATED.csv": "dd3137868f2bcd0daea69e7848e5135b2063fc49ce46ac2dec4a1628e6371a52",
+    "locked_wall_hotspot_selection_SIMULATED.csv": "5e31c9c41f4cdf66d8e433cc227e8ce00d99827c5bedf70f6704f6814b2edc49",
+    "VALIDATION_2025_SUMMARY.json": "eee10435ec2f8b9d22eab7ee83e1a82d9d9d66a17dd5c32a44e8cff58db5138f"
+  },
+  "roof_selection_simulation": [
+    {
+      "k": 3,
+      "method": "ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 3,
+      "oracle_set_overlap": 3,
+      "simulator_oracle_kWh_solar_heat": 16034.311980591465,
+      "simulator_selected_kWh_solar_heat": 16034.311980591465,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 3,
+      "method": "no_reflection",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 3,
+      "oracle_set_overlap": 3,
+      "simulator_oracle_kWh_solar_heat": 16034.311980591465,
+      "simulator_selected_kWh_solar_heat": 16034.311980591465,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 3,
+      "method": "direct_ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 3,
+      "oracle_set_overlap": 3,
+      "simulator_oracle_kWh_solar_heat": 16034.311980591465,
+      "simulator_selected_kWh_solar_heat": 16034.311980591465,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 5,
+      "method": "ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 5,
+      "oracle_set_overlap": 5,
+      "simulator_oracle_kWh_solar_heat": 21517.374453395685,
+      "simulator_selected_kWh_solar_heat": 21517.374453395685,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 5,
+      "method": "no_reflection",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 5,
+      "oracle_set_overlap": 5,
+      "simulator_oracle_kWh_solar_heat": 21517.374453395685,
+      "simulator_selected_kWh_solar_heat": 21517.374453395685,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 5,
+      "method": "direct_ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 5,
+      "oracle_set_overlap": 5,
+      "simulator_oracle_kWh_solar_heat": 21517.374453395685,
+      "simulator_selected_kWh_solar_heat": 21517.374453395685,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 10,
+      "method": "ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109",
+        "330453",
+        "97366",
+        "31563",
+        "342994",
+        "1108007"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 10,
+      "oracle_set_overlap": 10,
+      "simulator_oracle_kWh_solar_heat": 30315.118382781646,
+      "simulator_selected_kWh_solar_heat": 30315.118382781646,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 10,
+      "method": "no_reflection",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109",
+        "330453",
+        "97366",
+        "31563",
+        "342994",
+        "1108007"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 10,
+      "oracle_set_overlap": 10,
+      "simulator_oracle_kWh_solar_heat": 30315.118382781646,
+      "simulator_selected_kWh_solar_heat": 30315.118382781646,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    },
+    {
+      "k": 10,
+      "method": "direct_ai",
+      "candidate_roof_portions": 21,
+      "selected_building_ids": [
+        "58759",
+        "456552",
+        "588889",
+        "543700",
+        "713109",
+        "330453",
+        "97366",
+        "31563",
+        "342994",
+        "1108007"
+      ],
+      "selection_changed_vs_no_reflection": false,
+      "selected_set_overlap_vs_no_reflection": 10,
+      "oracle_set_overlap": 10,
+      "simulator_oracle_kWh_solar_heat": 30315.118382781646,
+      "simulator_selected_kWh_solar_heat": 30315.118382781646,
+      "simulator_regret_kWh_solar_heat": 0.0,
+      "gain_vs_no_reflection_kWh_solar_heat": 0.0,
+      "outperforms_no_reflection_on_simulated_decision": false,
+      "observed_intervention_benefit": false
+    }
+  ],
+  "wall_selection_simulation": [
+    {
+      "k": 10,
+      "specialist_method": "dedicated_hotspot_ai",
+      "candidate_wall_patches": 314,
+      "specialist_capture_percent_simulated": 72.65556173342482,
+      "direct_exposure_capture_percent_simulated": 3.2660181798684653,
+      "specialist_gain_percentage_points_simulated": 69.38954355355635,
+      "selected_set_overlap": 0,
+      "selection_changed": true,
+      "independently_observed_wall_reflection": false
+    },
+    {
+      "k": 20,
+      "specialist_method": "dedicated_hotspot_ai",
+      "candidate_wall_patches": 314,
+      "specialist_capture_percent_simulated": 85.87928725446315,
+      "direct_exposure_capture_percent_simulated": 11.455669865388982,
+      "specialist_gain_percentage_points_simulated": 74.42361738907417,
+      "selected_set_overlap": 0,
+      "selection_changed": true,
+      "independently_observed_wall_reflection": false
+    },
+    {
+      "k": 50,
+      "specialist_method": "dedicated_hotspot_ai",
+      "candidate_wall_patches": 314,
+      "specialist_capture_percent_simulated": 92.98388286287144,
+      "direct_exposure_capture_percent_simulated": 23.359601932354582,
+      "specialist_gain_percentage_points_simulated": 69.62428093051686,
+      "selected_set_overlap": 0,
+      "selection_changed": true,
+      "independently_observed_wall_reflection": false
+    }
+  ],
+  "satellite_temperature_proxy_development": {
+    "source_status": "EXPLORATORY_SATELLITE_PROXY_NOT_ROOF_VALIDATION",
+    "source": "Five user-provided validator JSON outputs in conversation; not independently reproduced inside this package",
+    "n_development_scenes": 5,
+    "correlated_grid_cell_rows": 135,
+    "scene_records": [
+      {
+        "date": "2025-04-23",
+        "cells": 23,
+        "ai_mae_C": 7.569280139278298,
+        "physics_mae_C": 7.524303409981671,
+        "no_reflection_mae_C": 7.269566913757394,
+        "ai_minus_no_reflection_mae_C": 0.29971322552090385,
+        "ai_minus_physics_mae_C": 0.04497672929662766
+      },
+      {
+        "date": "2025-05-26",
+        "cells": 28,
+        "ai_mae_C": 6.178780679684217,
+        "physics_mae_C": 6.134077366562224,
+        "no_reflection_mae_C": 6.814049468070528,
+        "ai_minus_no_reflection_mae_C": -0.6352687883863108,
+        "ai_minus_physics_mae_C": 0.04470331312199338
+      },
+      {
+        "date": "2025-06-03",
+        "cells": 27,
+        "ai_mae_C": 6.6823467414299165,
+        "physics_mae_C": 6.5993970190702305,
+        "no_reflection_mae_C": 6.876683990911505,
+        "ai_minus_no_reflection_mae_C": -0.19433724948158826,
+        "ai_minus_physics_mae_C": 0.082949722359686
+      },
+      {
+        "date": "2025-06-11",
+        "cells": 30,
+        "ai_mae_C": 6.289839618921832,
+        "physics_mae_C": 6.230421097082012,
+        "no_reflection_mae_C": 6.008319782573775,
+        "ai_minus_no_reflection_mae_C": 0.2815198363480569,
+        "ai_minus_physics_mae_C": 0.05941852183981933
+      },
+      {
+        "date": "2025-07-21",
+        "cells": 27,
+        "ai_mae_C": 4.412396572548632,
+        "physics_mae_C": 4.359036576005955,
+        "no_reflection_mae_C": 4.646901208717506,
+        "ai_minus_no_reflection_mae_C": -0.2345046361688743,
+        "ai_minus_physics_mae_C": 0.0533599965426772
+      }
+    ],
+    "means_C": {
+      "ai_mae_C": 6.226528750372578,
+      "physics_mae_C": 6.169447093740418,
+      "no_reflection_mae_C": 6.323104272806142,
+      "ai_minus_no_reflection_mae_C": -0.09657552243356253,
+      "ai_minus_physics_mae_C": 0.057081656632160714
+    },
+    "ai_better_than_no_reflection_scenes": 3,
+    "ai_better_than_physics_scenes": 0,
+    "independent_new_scene_test": false,
+    "individual_roof_accuracy_established": false,
+    "observed_decision_success_established": false
+  },
+  "evidence_gate": {
+    "simulator_wall_screening_improvement_shown": true,
+    "simulator_roof_screening_improvement_shown": false,
+    "real_world_decision_improvement_shown": false,
+    "reason": "No independently observed post-intervention outcomes or wall reflection ground truth; satellite scenes provide aggregate temperature proxy errors, not observed screening decisions.",
+    "scope": "Retrospective, already-inspected simulator data and five development satellite scenes; not independent prospective validation.",
+    "statistical_claim": "No independent scene-level uncertainty or significance claim; correlated spatial/temporal rows must not be treated as independent observations."
+  }
+}

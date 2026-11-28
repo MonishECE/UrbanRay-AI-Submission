@@ -1,0 +1,12 @@
+{
+  "status": "NOT_READY_NO_NEW_AI_OBSERVATIONAL_VALIDATION",
+  "missing_or_invalid": [
+    "No new real-weather three-way thermal face CSV (physics, AI, no-reflection)"
+  ],
+  "paired_AI_vs_Landsat_experiment_completed": false,
+  "roof_level_field_validation_completed": false,
+  "required_simulator_mode": "compare",
+  "required_weather": "authentic archived weather with cryptographically matched provenance; >=24h warmup",
+  "satellite_limits": "Landsat 30m gridded LST is spatially mixed; not an individual roof thermometer",
+  "next_step": "Obtain the required authentic simulation inputs before running validate_ai_landsat.py"
+}

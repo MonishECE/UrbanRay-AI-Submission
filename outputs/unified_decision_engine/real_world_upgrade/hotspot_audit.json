@@ -1,0 +1,13 @@
+{
+  "validation": "held-out against approximate physics only (NOT observations)",
+  "target": "extra absorbed solar exposure caused by reflections on wall patches",
+  "data_partition": "same locked date + spatial blocks as residual training report",
+  "model_candidate_test_tuning": "none; report-only, no retraining",
+  "comparator": "sort by no-reflection direct+sky exposure, a cheap but reflection-blind rule",
+  "scope": "dark-roof scenario; wall patches only; one day; same NYC district",
+  "counts_are_individual_correlated_patches_not_independent_roofs": true,
+  "run_time_speedup_shown": false,
+  "field_hotspot_detection_accuracy_proven": false,
+  "source_no_reflection_cannot_predict_reflected_energy": true,
+  "limitations": "This ranks modeled reflections, not hotspots measured by sensors; warm facade temperature and human heat exposure cannot be inferred."
+}

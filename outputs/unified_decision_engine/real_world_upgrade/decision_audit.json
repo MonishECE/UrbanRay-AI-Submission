@@ -1,0 +1,13 @@
+{
+  "scope": "Locked date + spatial-block held-out simulation labels only",
+  "physical_target": "modeled shortwave radiation absorbed by roof surfaces",
+  "impact_metric": "kWh of modeled absorbed SOLAR HEAT avoided on the modeled date, NOT kWh electricity or utility bill savings",
+  "candidate_unit": "held-out roof portions of buildings (spatial blocks may cut roofs)",
+  "building_portions": 21,
+  "simulated_hours": 24,
+  "reference": "approximate multibounce physics simulation, not measured roof cooling",
+  "independent_observational_validation": false,
+  "decision_advantage_is_not_guaranteed": true,
+  "all_methods_evaluated_against_identical_locked_simulator_labels": true,
+  "baseline_comparison": "same candidate roof portions and same top-k selection slots"
+}

@@ -1,0 +1,9 @@
+Reading original simulation faces, no generated/observed labels...
+Computing sparse neighboring-surface features for full time-matched meshes...
+Learning on 157920 train / 78960 validation; test 20976 previously reviewed rows...
+                           model  test_mae_Wm2  test_rmse_Wm2  top10_percent_reflection_test_mae_Wm2  num_face_hours  captured_top20_percent  top20_overlap
+                   No-reflection      7.898469      14.350504                              36.370103           20976               11.455670              0
+Previously published residual AI      3.634679       7.590883                              16.604341           20976               81.144882              7
+       Geometry-aware regression      3.081311       6.484859                              13.095431           20976               79.934782              8
+            Dedicated hotspot AI      3.021928       6.451479                              12.737298           20976               85.879287             10
+SAVED: /mnt/data/UrbanRay_AI_Enhanced/outputs/geometry_ai_upgrade

@@ -1,0 +1,4 @@
+radiation_method,mean_end_to_end_sw_ms,mean_SW_area_weighted_mae_vs_physics_Wm2
+ai,18.3016,10.2445
+no_reflection,0.0184,13.7544
+physics,0.2221,0.0

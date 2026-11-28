@@ -1,0 +1,92 @@
+{
+  "scope": "Retrospective comparison on original held-out synthetic dates and ray seed; same geometry; not independent field validation or fresh blind selection",
+  "training_rows": 74952,
+  "test_scenarios": 24,
+  "training_dates": [
+    [
+      "2025-02-12",
+      440,
+      120
+    ],
+    [
+      "2025-04-09",
+      620,
+      80
+    ],
+    [
+      "2025-06-11",
+      780,
+      140
+    ],
+    [
+      "2025-08-07",
+      530,
+      200
+    ],
+    [
+      "2025-10-13",
+      410,
+      170
+    ],
+    [
+      "2025-12-03",
+      280,
+      100
+    ]
+  ],
+  "test_dates": [
+    [
+      "2025-01-17",
+      380,
+      90
+    ],
+    [
+      "2025-05-14",
+      730,
+      120
+    ],
+    [
+      "2025-09-04",
+      490,
+      240
+    ],
+    [
+      "2025-11-19",
+      350,
+      160
+    ]
+  ],
+  "training_seed": 711,
+  "test_seed": 919,
+  "features": [
+    "source_Wm2",
+    "first_reflection_Wm2",
+    "one_bounce_abs_Wm2",
+    "albedo",
+    "sky",
+    "area_m2",
+    "height_m",
+    "normal_z",
+    "sun_up"
+  ],
+  "models": {
+    "ridge": "StandardScaler + Ridge(alpha=1)",
+    "random_forest": "40 trees, depth 12, min leaf 8, seed 42",
+    "packaged_gradient_boosting": "Existing model, not retrained"
+  },
+  "mean_errors": {
+    "packaged_gradient_boosting": {
+      "mae_Wm2": 0.6318278289599922,
+      "wall_mae_Wm2": 0.6507982301805998
+    },
+    "random_forest": {
+      "mae_Wm2": 0.6482963506651546,
+      "wall_mae_Wm2": 0.666203799022793
+    },
+    "ridge": {
+      "mae_Wm2": 0.8000982902149212,
+      "wall_mae_Wm2": 0.7984911713086976
+    }
+  },
+  "sklearn_version": "1.8.0"
+}

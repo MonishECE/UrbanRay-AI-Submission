@@ -1,0 +1,133 @@
+{
+  "simulation": "88 real NYC footprint polygon prisms, approximate physics, assumed materials",
+  "core_buildings": 88,
+  "context_included": false,
+  "total_buildings_simulated": 88,
+  "face_count": 2082,
+  "geometry_sha256": "b69d40721de0523836ed8dd2ce13204e8f9100bbc9f2327121a19c9e6466b0b3",
+  "context_geojson_sha256": null,
+  "geometry_historical_limit": "2026 snapshot; not guaranteed correct for each weather date",
+  "weather_file": "SMOKE_ONLY_daylight_2hour_weather.csv",
+  "weather_source": "UNVERIFIED input (may be synthetic); NOT claimable as observed weather",
+  "weather_provenance_verified": false,
+  "weather_sha256": "a13ee85ec97b57575c857204efa5ce52a0df479a201b3f9a39a31711a78cd7ef",
+  "warmup_hours": 0,
+  "evaluated_hours": 2,
+  "sun_location_latitude": 40.753,
+  "sun_location_longitude": -73.98670000000001,
+  "operator": {
+    "rays_per_surface": 1,
+    "seed": 44,
+    "num_patches": 2082,
+    "nonzero_links": 2672,
+    "max_reciprocity_power_area_residual_m2": 5.684341886080802e-14,
+    "sky_fraction_area_weighted": 0.5495268150167156,
+    "source": "geometric Monte Carlo + area reciprocity symmetrization"
+  },
+  "shadow_samples": 1,
+  "bounces": 2,
+  "materials_assumed": {
+    "roof": {
+      "alpha": 0.18,
+      "emissivity": 0.91,
+      "k": 0.85,
+      "volume_heat_capacity": 1550000.0,
+      "skin_depth_m": 0.065,
+      "substrate_depth_m": 0.25,
+      "backside_h": 0.9
+    },
+    "wall": {
+      "alpha": 0.3,
+      "emissivity": 0.92,
+      "k": 1.25,
+      "volume_heat_capacity": 1800000.0,
+      "skin_depth_m": 0.09,
+      "substrate_depth_m": 0.3,
+      "backside_h": 1.0
+    },
+    "ground": {
+      "alpha": 0.12,
+      "emissivity": 0.95,
+      "k": 0.76,
+      "volume_heat_capacity": 1650000.0,
+      "skin_depth_m": 0.11,
+      "substrate_depth_m": 0.45,
+      "backside_h": 0.5
+    }
+  },
+  "scenario_names": [
+    "dark_roof",
+    "reflective_roof"
+  ],
+  "radiation_method": "compare",
+  "compared_methods": [
+    "physics",
+    "ai",
+    "no_reflection"
+  ],
+  "surrogate_model_file": "selected_surrogate.joblib",
+  "surrogate_training_labels": "simulated multibounce SW absorption, not field measurements",
+  "ai_energy_cap_does_not_verify_energy_conservation": true,
+  "scenario_assumed_materials": {
+    "dark_roof": {
+      "roof": {
+        "alpha": 0.18,
+        "emissivity": 0.91,
+        "k": 0.85,
+        "volume_heat_capacity": 1550000.0,
+        "skin_depth_m": 0.065,
+        "substrate_depth_m": 0.25,
+        "backside_h": 0.9
+      },
+      "wall": {
+        "alpha": 0.3,
+        "emissivity": 0.92,
+        "k": 1.25,
+        "volume_heat_capacity": 1800000.0,
+        "skin_depth_m": 0.09,
+        "substrate_depth_m": 0.3,
+        "backside_h": 1.0
+      },
+      "ground": {
+        "alpha": 0.12,
+        "emissivity": 0.95,
+        "k": 0.76,
+        "volume_heat_capacity": 1650000.0,
+        "skin_depth_m": 0.11,
+        "substrate_depth_m": 0.45,
+        "backside_h": 0.5
+      }
+    },
+    "reflective_roof": {
+      "roof": {
+        "alpha": 0.58,
+        "emissivity": 0.91,
+        "k": 0.85,
+        "volume_heat_capacity": 1550000.0,
+        "skin_depth_m": 0.065,
+        "substrate_depth_m": 0.25,
+        "backside_h": 0.9
+      },
+      "wall": {
+        "alpha": 0.3,
+        "emissivity": 0.92,
+        "k": 1.25,
+        "volume_heat_capacity": 1800000.0,
+        "skin_depth_m": 0.09,
+        "substrate_depth_m": 0.3,
+        "backside_h": 1.0
+      },
+      "ground": {
+        "alpha": 0.12,
+        "emissivity": 0.95,
+        "k": 0.76,
+        "volume_heat_capacity": 1650000.0,
+        "skin_depth_m": 0.11,
+        "substrate_depth_m": 0.45,
+        "backside_h": 0.5
+      }
+    }
+  },
+  "surface_temperature_accuracy": "NOT independently established",
+  "water_evaporation_and_tree_canopies": "NOT included without verified geometry/material inputs"
+}

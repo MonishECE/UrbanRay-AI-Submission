@@ -1,0 +1,18 @@
+{
+  "code_tests": "PYTHONPATH=src python -m pytest -q tests",
+  "code_tests_result": "34 passed",
+  "model_training": "Reflection-residual and direct AI candidates refit on train+validation; selected using validation only",
+  "model_selection": "residual",
+  "locked_test_rows": 20976,
+  "locked_test_MAE_Wm2_residual": 3.634678910545125,
+  "locked_test_MAE_Wm2_no_reflection": 7.898469302127488,
+  "full_thermal_integration_smoke": "12 synthetic-weather result rows (2 hours x 2 roof scenarios x 3 radiation methods), no recorded errors",
+  "thermal_smoke_weather_observed": false,
+  "runtime_note": "AI slower than sparse physics shortwave solver in the small smoke run; see report",
+  "dashboard_browser_check": "Playwright Chromium loaded script and data; model/scenario controls and building rows clickable; no JavaScript page errors",
+  "dashboard_2d_fallback_browser_verified": true,
+  "dashboard_WebGL_3d_browser_verified": false,
+  "dashboard_3d_note": "WebGL unavailable in automated headless browser; 3D branch generated from matched original mesh but not visually verified in this environment",
+  "real_world_rooftop_temperature_validated": false,
+  "outside_scientific_brief_exact_text_verified": false
+}

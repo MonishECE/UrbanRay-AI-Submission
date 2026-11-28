@@ -1,0 +1,96 @@
+{
+  "evidence": "hypothetical synthetic irradiation, same real-footprint geometry, distinct dates and operator seed; not real-world or geographic holdout",
+  "training_dates": [
+    "2025-02-12",
+    "2025-04-09",
+    "2025-06-11",
+    "2025-08-07",
+    "2025-10-13",
+    "2025-12-03"
+  ],
+  "test_dates": [
+    "2025-01-17",
+    "2025-05-14",
+    "2025-09-04",
+    "2025-11-19"
+  ],
+  "training_weather": [
+    [
+      "2025-02-12",
+      440,
+      120
+    ],
+    [
+      "2025-04-09",
+      620,
+      80
+    ],
+    [
+      "2025-06-11",
+      780,
+      140
+    ],
+    [
+      "2025-08-07",
+      530,
+      200
+    ],
+    [
+      "2025-10-13",
+      410,
+      170
+    ],
+    [
+      "2025-12-03",
+      280,
+      100
+    ]
+  ],
+  "test_weather": [
+    [
+      "2025-01-17",
+      380,
+      90
+    ],
+    [
+      "2025-05-14",
+      730,
+      120
+    ],
+    [
+      "2025-09-04",
+      490,
+      240
+    ],
+    [
+      "2025-11-19",
+      350,
+      160
+    ]
+  ],
+  "training_seed": 711,
+  "test_seed": 919,
+  "train_face_rows": 74952,
+  "test_scenarios": 24,
+  "features": [
+    "source_Wm2",
+    "first_reflection_Wm2",
+    "one_bounce_abs_Wm2",
+    "albedo",
+    "sky",
+    "area_m2",
+    "height_m",
+    "normal_z",
+    "sun_up"
+  ],
+  "mean_scene_mae_Wm2": {
+    "learned_hybrid": 0.6318278289599922,
+    "no_reflection": 13.444574242253069,
+    "one_bounce_physics": 2.7479620503446545,
+    "three_bounce_physics": 0.13087271663194913
+  },
+  "model_use": "optional research comparator; default converged physics for interventions",
+  "geometry_sha256": "b69d40721de0523836ed8dd2ce13204e8f9100bbc9f2327121a19c9e6466b0b3",
+  "sklearn_version": "1.8.0",
+  "model_sha256": "326c404ac15d7f111f3f620de4b405194a5bb5987fa1274cc8f3559b639329b9"
+}

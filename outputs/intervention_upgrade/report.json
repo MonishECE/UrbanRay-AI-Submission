@@ -1,0 +1,156 @@
+{
+  "status": "simulation only; no measured intervention or field validation",
+  "geometry_sha256": "b69d40721de0523836ed8dd2ce13204e8f9100bbc9f2327121a19c9e6466b0b3",
+  "irradiance_archive_sha256": "992656575f3004fce844b089c32539069af32aa36011b51d8a924a015877916f",
+  "geometry_patches": 2082,
+  "buildings": 88,
+  "candidate_count": 176,
+  "irradiance_samples": 12,
+  "dates": [
+    "2025-06-21",
+    "2025-07-15",
+    "2025-08-16",
+    "2025-09-15"
+  ],
+  "operator_seeds": [
+    202,
+    303,
+    404
+  ],
+  "rays_per_patch": 32,
+  "shadow_samples": 8,
+  "case_evaluations": 2112,
+  "max_energy_residual": 1.47519643595019e-11,
+  "robust_pareto_count": 1,
+  "stress_mean_daylight_mae_Wm2": {
+    "frozen_hotspot_ai": 5.247891708039685,
+    "frozen_radiation_ai": 5.306523387315675,
+    "no_reflection": 15.158970261238665,
+    "one_bounce_physics": 3.039996600280619,
+    "three_bounce_physics": 0.14363940286953425
+  },
+  "stress_weather": "hypothetical inputs; frozen weights, converged simulation reference; same geometry, not independent field or geographic holdout",
+  "stress_inputs": [
+    {
+      "time": "2025-03-20T12:00:00-04:00",
+      "dni_Wm2": 650,
+      "dhi_Wm2": 100,
+      "temperature_C": 12,
+      "wind_ms": 4
+    },
+    {
+      "time": "2025-09-22T15:00:00-04:00",
+      "dni_Wm2": 550,
+      "dhi_Wm2": 170,
+      "temperature_C": 24,
+      "wind_ms": 3
+    },
+    {
+      "time": "2025-12-21T12:00:00-05:00",
+      "dni_Wm2": 500,
+      "dhi_Wm2": 80,
+      "temperature_C": 5,
+      "wind_ms": 5
+    },
+    {
+      "time": "2025-07-10T10:00:00-04:00",
+      "dni_Wm2": 150,
+      "dhi_Wm2": 300,
+      "temperature_C": 29,
+      "wind_ms": 2
+    },
+    {
+      "time": "2025-07-10T16:00:00-04:00",
+      "dni_Wm2": 850,
+      "dhi_Wm2": 100,
+      "temperature_C": 34,
+      "wind_ms": 3
+    },
+    {
+      "time": "2025-07-10T00:00:00-04:00",
+      "dni_Wm2": 0,
+      "dhi_Wm2": 0,
+      "temperature_C": 24,
+      "wind_ms": 2
+    }
+  ],
+  "model_sha256": {
+    "regression_surrogate.joblib": "0ff3ae698bf8485e8c62e3b10bfc83f306bc912ab77346e9958fc53206a29960",
+    "hotspot_surrogate.joblib": "25046dea7c9079d667c17bb25a034a7b450831a84f98a9b35ef8f1b6299ba9df"
+  },
+  "transport_audits": [
+    {
+      "date": "2025-06-21",
+      "seed": 202,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.411191238201696e-11
+    },
+    {
+      "date": "2025-07-15",
+      "seed": 202,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.4275054434481204e-11
+    },
+    {
+      "date": "2025-08-16",
+      "seed": 202,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.4130467457927738e-11
+    },
+    {
+      "date": "2025-09-15",
+      "seed": 202,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.3690697845381255e-11
+    },
+    {
+      "date": "2025-06-21",
+      "seed": 303,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.3640686835415528e-11
+    },
+    {
+      "date": "2025-07-15",
+      "seed": 303,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.3929966761492118e-11
+    },
+    {
+      "date": "2025-08-16",
+      "seed": 303,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.3625203574287933e-11
+    },
+    {
+      "date": "2025-09-15",
+      "seed": 303,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.340550119567332e-11
+    },
+    {
+      "date": "2025-06-21",
+      "seed": 404,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.47519643595019e-11
+    },
+    {
+      "date": "2025-07-15",
+      "seed": 404,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.4732756669370347e-11
+    },
+    {
+      "date": "2025-08-16",
+      "seed": 404,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.46519323727779e-11
+    },
+    {
+      "date": "2025-09-15",
+      "seed": 404,
+      "iterations": 15,
+      "max_relative_energy_residual": 1.4283317871943634e-11
+    }
+  ],
+  "interpretation": "kW is mean instantaneous modeled absorbed solar power across three archived daylight samples per date, not kWh/day; min/max across dates/seeds are sensitivity ranges, not confidence intervals. Candidate effects are isolated in this approximate model only. Pareto is two-objective, not a safety standard or cost optimization."
+}

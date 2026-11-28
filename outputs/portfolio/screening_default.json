@@ -1,0 +1,247 @@
+{
+  "config": {
+    "budget_usd": 500000,
+    "fixed_cost_per_building_usd": 4500,
+    "cost_per_m2_usd": 16,
+    "high_albedo_cost_multiplier": 1.15,
+    "equivalent_sun_hours_year": 1000,
+    "heat_to_load_fraction": 0.2,
+    "electricity_price_usd_per_kwh": 0.22,
+    "hvac_cop": 3.5,
+    "program_years": 20,
+    "discount_rate": 0.06,
+    "risk_aversion": 0.25,
+    "facade_penalty_usd_per_kw": 0,
+    "max_peak_wall_extra_Wm2": 1000
+  },
+  "plans": {
+    "optimizer": {
+      "selected": [
+        {
+          "building_id": "1008746",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "1260324",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "204460",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "227729",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "367643",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "456552",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "473538",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "553871",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "584597",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "58759",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "588889",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "632349",
+          "roof_albedo": 0.58
+        }
+      ],
+      "cost_usd": 496984.6088122337,
+      "annual_value_usd": 82353.8475607451,
+      "npv_usd": 447607.5347552454,
+      "objective": 447607.5347552454,
+      "payback_years": 6.034746688011783,
+      "mean_isolated_roof_kw": 6669.0013886451225,
+      "sum_isolated_wall_kw": 667.779664451252
+    },
+    "roof_area_m2": {
+      "selected": [
+        {
+          "building_id": "1260324",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "204460",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "367643",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "409047",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "456552",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "553871",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "584597",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "58759",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "632349",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "680284",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "724732",
+          "roof_albedo": 0.58
+        }
+      ],
+      "cost_usd": 498537.9200988999,
+      "annual_value_usd": 79485.16294947469,
+      "npv_usd": 413150.6369763972,
+      "objective": 413150.6369763972,
+      "payback_years": 6.2720877909730035,
+      "mean_isolated_roof_kw": 6475.0395604261175,
+      "sum_isolated_wall_kw": 941.6341518829569
+    },
+    "mean_roof_avoided_kW": {
+      "selected": [
+        {
+          "building_id": "1260324",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "204460",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "367643",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "409047",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "456552",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "553871",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "584597",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "58759",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "588889",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "632349",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "724732",
+          "roof_albedo": 0.58
+        }
+      ],
+      "cost_usd": 498027.2747477487,
+      "annual_value_usd": 80896.51447710999,
+      "npv_usd": 429849.3731612271,
+      "objective": 429849.3731612271,
+      "payback_years": 6.156350220610155,
+      "mean_isolated_roof_kw": 6570.403940002606,
+      "sum_isolated_wall_kw": 873.0160629902849
+    },
+    "value_per_dollar": {
+      "selected": [
+        {
+          "building_id": "1008746",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "1260324",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "204460",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "35059",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "367643",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "473538",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "553871",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "584597",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "58759",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "588889",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "632349",
+          "roof_albedo": 0.58
+        },
+        {
+          "building_id": "941658",
+          "roof_albedo": 0.58
+        }
+      ],
+      "cost_usd": 490966.47644263646,
+      "annual_value_usd": 81620.69452448886,
+      "npv_usd": 445216.4595578319,
+      "objective": 445216.4595578319,
+      "payback_years": 6.015220518557712,
+      "mean_isolated_roof_kw": 6607.822087560157,
+      "sum_isolated_wall_kw": 596.1503869604356
+    }
+  }
+}

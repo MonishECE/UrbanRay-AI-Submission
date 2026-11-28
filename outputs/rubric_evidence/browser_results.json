@@ -1,0 +1,92 @@
+{
+  "browser": "Chromium",
+  "local_file_navigation": false,
+  "loading_method": "Chromium set_content; file URLs blocked by container policy",
+  "actual_browser": true,
+  "results": [
+    {
+      "case": "ordinary_default",
+      "budget": 500000,
+      "roof_count": 12,
+      "displayed_cost_usd": 496985.0,
+      "displayed_npv": "$447,608",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "Updated: 12 roofs, $496,985 within $500,000 budget. Fixed default plan: joint simulation comparison is available below."
+    },
+    {
+      "case": "ordinary_250k",
+      "budget": 250000,
+      "roof_count": 6,
+      "displayed_cost_usd": 248102.0,
+      "displayed_npv": "$234,759",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "Updated: 6 roofs, $248,102 within $250,000 budget. Custom plan: isolated screening only; joint simulation unavailable for these inputs."
+    },
+    {
+      "case": "repeat_default",
+      "budget": 500000,
+      "roof_count": 12,
+      "displayed_cost_usd": 496985.0,
+      "displayed_npv": "$447,608",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "Updated: 12 roofs, $496,985 within $500,000 budget. Fixed default plan: joint simulation comparison is available below."
+    },
+    {
+      "case": "demanding_2m",
+      "budget": 2000000,
+      "roof_count": 34,
+      "displayed_cost_usd": 1000641.0,
+      "displayed_npv": "$703,270",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "Updated: 34 roofs, $1,000,641 within $2,000,000 budget. Custom plan: isolated screening only; joint simulation unavailable for these inputs."
+    },
+    {
+      "case": "invalid_budget",
+      "preserved_previous_plan": true,
+      "export_disabled": true,
+      "warning": "Check Budget ($). Previous valid results are preserved; correct the input and update again. Export is disabled until inputs are valid."
+    },
+    {
+      "case": "unsupported_custom_joint",
+      "isolated_plan_available": true,
+      "explicit_warning": "Updated: 6 roofs, $248,102 within $250,000 budget. Custom plan: isolated screening only; joint simulation unavailable for these inputs.",
+      "fixed_reference_distinguished": true
+    },
+    {
+      "case": "zero_budget",
+      "budget": 0,
+      "roof_count": 0,
+      "displayed_cost_usd": 0.0,
+      "displayed_npv": "$0",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "No roofs selected: budget is zero. Custom plan: isolated screening only; joint simulation unavailable for these inputs."
+    },
+    {
+      "case": "zero_electricity_value",
+      "budget": 500000,
+      "roof_count": 0,
+      "displayed_cost_usd": 0.0,
+      "displayed_npv": "$0",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "No feasible positive-value alternatives under these assumptions and reflection limit. Relax the limit or revise assumptions. Custom plan: isolated screening only; joint simulation unavailable for these inputs."
+    },
+    {
+      "case": "reset_after_failures",
+      "budget": 500000,
+      "roof_count": 12,
+      "displayed_cost_usd": 496985.0,
+      "displayed_npv": "$447,608",
+      "unique_buildings": true,
+      "within_budget": true,
+      "status": "Updated: 12 roofs, $496,985 within $500,000 budget. Fixed default plan: joint simulation comparison is available below."
+    }
+  ],
+  "javascript_errors": [],
+  "export_rows": 12
+}

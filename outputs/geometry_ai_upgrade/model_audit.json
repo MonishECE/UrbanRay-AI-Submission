@@ -1,0 +1,235 @@
+{
+  "source_file_sha256": "4803ea86d8b46caa9e3a5dfff1618d4391641e174d2ea36443aab65a70a1e35a",
+  "graph": {
+    "radius_m": 110.0,
+    "max_neighbors": 48,
+    "minimum_distance_m": 4.0,
+    "not_line_of_sight_verified": true,
+    "nonzero_facing_links": 17434
+  },
+  "partition": {
+    "dates_train": [
+      "2025-06-20",
+      "2025-06-21"
+    ],
+    "date_validation": "2025-06-22",
+    "date_test": "2025-06-23",
+    "test_spatial_blocks": [
+      "-1_0",
+      "0_0",
+      "2_-1",
+      "2_1"
+    ],
+    "train_rows": 157920,
+    "val_rows": 78960,
+    "test_rows": 20976
+  },
+  "splits": {
+    "train": 157920,
+    "validation": 78960,
+    "previously_seen_test": 20976
+  },
+  "train_subsample": 45000,
+  "refit_train_plus_validation": 123960,
+  "feature_names": [
+    "area_m2",
+    "z_m",
+    "albedo_assumed",
+    "kind_code",
+    "source_flux_Wm2",
+    "direct_plus_sky_abs_Wm2",
+    "DNI_grid_Wm2",
+    "DHI_grid_Wm2",
+    "air_temp_C_grid",
+    "wind_grid_ms",
+    "sun_east",
+    "sun_north",
+    "sun_up",
+    "sky_fraction_modeled",
+    "nx",
+    "ny",
+    "nz",
+    "neighbor_buildings_100m",
+    "nearest_other_building_m",
+    "neighbor_roof_height_above_m",
+    "facing_exchange_proxy",
+    "neighbor_reflection_proxy_Wm2"
+  ],
+  "local_geometry_proxy_has_occlusion": false,
+  "model_selection": "only June 22 validation; June 23 old test read after selection",
+  "selection": [
+    {
+      "role": "regression",
+      "transform": "none",
+      "parameters": {
+        "max_iter": 180,
+        "max_leaf_nodes": 19,
+        "learning_rate": 0.065,
+        "l2_regularization": 1.0
+      },
+      "validation_mae_Wm2": 2.566332150251494,
+      "validation_wall_hotspot_top20": {
+        "captured_percent": 79.24668239219912,
+        "overlap": 9,
+        "wall_patches": 1232,
+        "k": 20
+      }
+    },
+    {
+      "role": "hotspot",
+      "transform": "log1p",
+      "parameters": {
+        "max_iter": 180,
+        "max_leaf_nodes": 19,
+        "learning_rate": 0.065,
+        "l2_regularization": 1.0
+      },
+      "validation_mae_Wm2": 2.5884844619839944,
+      "validation_wall_hotspot_top20": {
+        "captured_percent": 78.93828167297022,
+        "overlap": 8,
+        "wall_patches": 1232,
+        "k": 20
+      }
+    },
+    {
+      "role": "regression",
+      "transform": "none",
+      "parameters": {
+        "max_iter": 260,
+        "max_leaf_nodes": 25,
+        "learning_rate": 0.045,
+        "l2_regularization": 3.0
+      },
+      "validation_mae_Wm2": 2.533354725437526,
+      "validation_wall_hotspot_top20": {
+        "captured_percent": 77.34216590963939,
+        "overlap": 8,
+        "wall_patches": 1232,
+        "k": 20
+      }
+    },
+    {
+      "role": "hotspot",
+      "transform": "log1p",
+      "parameters": {
+        "max_iter": 260,
+        "max_leaf_nodes": 25,
+        "learning_rate": 0.045,
+        "l2_regularization": 3.0
+      },
+      "validation_mae_Wm2": 2.590525864303516,
+      "validation_wall_hotspot_top20": {
+        "captured_percent": 78.12649496938599,
+        "overlap": 8,
+        "wall_patches": 1232,
+        "k": 20
+      }
+    }
+  ],
+  "chosen_regression": {
+    "role": "regression",
+    "transform": "none",
+    "parameters": {
+      "max_iter": 260,
+      "max_leaf_nodes": 25,
+      "learning_rate": 0.045,
+      "l2_regularization": 3.0
+    },
+    "validation_mae_Wm2": 2.533354725437526,
+    "validation_wall_hotspot_top20": {
+      "captured_percent": 77.34216590963939,
+      "overlap": 8,
+      "wall_patches": 1232,
+      "k": 20
+    }
+  },
+  "chosen_hotspot": {
+    "role": "hotspot",
+    "transform": "log1p",
+    "parameters": {
+      "max_iter": 180,
+      "max_leaf_nodes": 19,
+      "learning_rate": 0.065,
+      "l2_regularization": 1.0
+    },
+    "validation_mae_Wm2": 2.5884844619839944,
+    "validation_wall_hotspot_top20": {
+      "captured_percent": 78.93828167297022,
+      "overlap": 8,
+      "wall_patches": 1232,
+      "k": 20
+    }
+  },
+  "results_on_previously_inspected_test": [
+    {
+      "model": "No-reflection",
+      "test_mae_Wm2": 7.898469302127488,
+      "test_rmse_Wm2": 14.35050380036642,
+      "top10_percent_reflection_test_mae_Wm2": 36.37010321647714,
+      "wall_hotspot_top20": {
+        "captured_percent": 11.45566986538899,
+        "overlap": 0,
+        "wall_patches": 314,
+        "k": 20
+      },
+      "num_face_hours": 20976
+    },
+    {
+      "model": "Previously published residual AI",
+      "test_mae_Wm2": 3.6346789105451247,
+      "test_rmse_Wm2": 7.590883258796245,
+      "top10_percent_reflection_test_mae_Wm2": 16.604340788004045,
+      "wall_hotspot_top20": {
+        "captured_percent": 81.14488249771584,
+        "overlap": 7,
+        "wall_patches": 314,
+        "k": 20
+      },
+      "num_face_hours": 20976
+    },
+    {
+      "model": "Controlled ablation (same training, no geometry)",
+      "test_mae_Wm2": 3.6910345495264587,
+      "test_rmse_Wm2": 7.660436482017227,
+      "top10_percent_reflection_test_mae_Wm2": 16.632922446792712,
+      "wall_hotspot_top20": {
+        "captured_percent": 76.81213498304203,
+        "overlap": 5,
+        "wall_patches": 314,
+        "k": 20
+      },
+      "num_face_hours": 20976
+    },
+    {
+      "model": "Geometry-aware regression",
+      "test_mae_Wm2": 3.081310729247769,
+      "test_rmse_Wm2": 6.484859314306395,
+      "top10_percent_reflection_test_mae_Wm2": 13.095431174535463,
+      "wall_hotspot_top20": {
+        "captured_percent": 79.93478247175722,
+        "overlap": 8,
+        "wall_patches": 314,
+        "k": 20
+      },
+      "num_face_hours": 20976
+    },
+    {
+      "model": "Dedicated hotspot AI",
+      "test_mae_Wm2": 3.021928019806697,
+      "test_rmse_Wm2": 6.451479308320779,
+      "top10_percent_reflection_test_mae_Wm2": 12.737298341118729,
+      "wall_hotspot_top20": {
+        "captured_percent": 85.87928725446315,
+        "overlap": 10,
+        "wall_patches": 314,
+        "k": 20
+      },
+      "num_face_hours": 20976
+    }
+  ],
+  "real_observation_validation_completed": false,
+  "independent_new_lockbox_available": false,
+  "claim": "This release reports exploratory comparison to simulated physics, NOT unseen field validation",
+  "elapsed_s_including_io": 13.621
+}
